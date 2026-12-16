@@ -55,7 +55,7 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--clay);border:1px solid currentColor;border-radius:999px;padding:1px 10px}
 .card a.map.order{margin-top:0;padding-top:2px;color:light-dark(#13315c,#9fd0ff)}
 .card a.map{margin-top:auto;font-size:15px;font-weight:700;text-decoration:none;padding-top:6px}
-#coffee{background:var(--sand)}
+#coffee,#places,#hotels{background:var(--sand)}
 #coffee .clist a,#coffee .csearch input,#coffee .csearch select{background:var(--bg)}
 details.sec summary,details#cd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;margin:8px 0 4px}
 details.sec summary::-webkit-details-marker,details#cd summary::-webkit-details-marker{display:none}
@@ -74,7 +74,6 @@ h4.area .ar{color:var(--mut);font-weight:500}
 .clist a:hover{border-color:var(--clay)}
 h4.area{font-size:17px;color:var(--clay);margin:22px 0 8px}
 h3.sub{font-size:24px;margin:40px 0 14px}
-#history{background:var(--sand)}
 .tl{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--sun);display:grid;gap:22px;max-width:820px}
 .tl li{padding-inline-start:24px;position:relative}
 .tl li::before{content:"";position:absolute;inset-inline-start:-11px;top:9px;width:19px;height:19px;border-radius:50%;background:var(--green);border:3px solid var(--sun)}
@@ -99,7 +98,6 @@ footer a{color:#9fd0ff}
 <aside class="side" aria-label="أقسام الموقع">
 <div class="hd">الأقسام<label for="mnu" class="x" aria-label="إغلاق القائمة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></label></div>
 <a href="#places" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>المعالم</a>
-<a href="#history" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>التاريخ</a>
 <a href="#food" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2M12 3v2"/></svg>المطاعم</a>
 <a href="#coffee" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>القهوة المختصة</a>
 <a href="#malls" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>المولات</a>
@@ -145,23 +143,6 @@ footer a{color:#9fd0ff}
 <article class="card"><span class="tag">قلاع ومتاحف</span><h3>بيت محمد بن خليفة</h3><p>من مواقع التراث في المدينة اللي تعرّف بحياة العين قديماً.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bait+Mohammed+bin+Khalifa+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">عائلي</span><h3>متحف العين للسيارات الكلاسيكية</h3><p>وجهة حلوة لعشاق السيارات القديمة والعائلات.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ain+Classic+Cars+Museum">افتح في الخريطة ←</a></article>
 </div>
-</details>
-</div></section>
-
-<section id="history"><div class="w">
-<h2>تاريخ العين وتراثها</h2>
-<p class="lead">اسم العين جاي من عيون الماء العذبة اللي خلّت الناس يستقرون فيها من آلاف السنين، وما زالت من أقدم المستوطنات المأهولة في العالم.</p>
-<details class="sec">
-<summary>اعرض المحطات</summary>
-<ol class="tl">
-<li><b>قبل 8,000 سنة</b>آثار من العصر الحجري الحديث حول جبل حفيت تشهد على أقدم الناس اللي عاشوا في المنطقة.</li>
-<li><b>حوالي 3000 قبل الميلاد</b>مقابر حفيت على شكل خلايا النحل، وبداية الاستيطان في هيلي.</li>
-<li><b>حوالي 2000 قبل الميلاد</b>بناء مقبرة هيلي الكبرى في العصر البرونزي، وتوسّع المستوطنة بالمباني والمقابر الضخمة.</li>
-<li><b>العصر الحديدي</b>ظهور أنظمة الري بالأفلاج اللي ما زالت تسقي الواحات لليوم.</li>
-<li><b>تسعينيات القرن 19</b>بناء قلعة الجاهلي في عهد الشيخ زايد بن خليفة (زايد الأول)، وبناء قصر المويجعي في الفترة نفسها.</li>
-<li><b>2011</b>تسجيل «المواقع الثقافية في العين» (حفيت وهيلي وبدع بنت سعود والواحات) في قائمة التراث العالمي لليونسكو.</li>
-<li><b>2026</b>اختيار العين عاصمة للسياحة العربية.</li>
-</ol>
 </details>
 </div></section>
 
