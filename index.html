@@ -57,10 +57,10 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .card a.map{margin-top:auto;font-size:15px;font-weight:700;text-decoration:none;padding-top:6px}
 #coffee{background:var(--sand)}
 #coffee .clist a,#coffee .csearch input,#coffee .csearch select{background:var(--bg)}
-details#cd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;margin:8px 0 4px}
-details#cd summary::-webkit-details-marker{display:none}
-details#cd summary::after{content:"▾"}
-details#cd[open] summary::after{content:"▴"}
+details.sec summary,details#cd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;margin:8px 0 4px}
+details.sec summary::-webkit-details-marker,details#cd summary::-webkit-details-marker{display:none}
+details.sec summary::after,details#cd summary::after{content:"▾"}
+details.sec[open] summary::after,details#cd[open] summary::after{content:"▴"}
 .csearch{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
 .csearch input,.csearch select{flex:1 1 240px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--sand);color:var(--ink);padding:0 14px;font:inherit;font-size:16px}
 .csearch input:focus,.csearch select:focus{outline:2px solid var(--sun);outline-offset:1px}
@@ -131,6 +131,8 @@ footer a{color:#9fd0ff}
 <section id="places"><div class="w">
 <h2>أبرز معالم العين</h2>
 <p class="lead">من قمة جبل حفيت إلى ظل النخيل في الواحة، هذي الأماكن اللي ما تكتمل زيارة العين بدونها.</p>
+<details class="sec">
+<summary>اعرض كل المعالم</summary>
 <div class="cards">
 <article class="card"><span class="tag">طبيعة وإطلالة</span><h3>جبل حفيت</h3><p>أعلى قمة في إمارة أبوظبي وثاني أعلى قمة في الإمارات بارتفاع 1,249 متر. الطريق للقمة من أشهر طرق الإمارات، وأحلى وقت له الشروق أو الغروب. تحت الجبل منتزه جبل حفيت الصحراوي، وفيه مقابر عمرها 5,000 سنة وآثار من العصر الحجري.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Jebel+Hafeet+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">تراث عالمي</span><h3>واحة العين</h3><p>قلب المدينة الأخضر: آلاف النخيل بأنواع كثيرة، وممرات ظليلة تسقيها الأفلاج القديمة، وكثير من مزارعها لسه شغالة لليوم. عند مدخلها مركز بيئي يشرح نظام الأفلاج.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ain+Oasis">افتح في الخريطة ←</a></article>
@@ -148,11 +150,14 @@ footer a{color:#9fd0ff}
 <article class="card"><span class="tag">قلاع ومتاحف</span><h3>بيت محمد بن خليفة</h3><p>من مواقع التراث في المدينة اللي تعرّف بحياة العين قديماً.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bait+Mohammed+bin+Khalifa+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">عائلي</span><h3>متحف العين للسيارات الكلاسيكية</h3><p>وجهة حلوة لعشاق السيارات القديمة والعائلات.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ain+Classic+Cars+Museum">افتح في الخريطة ←</a></article>
 </div>
+</details>
 </div></section>
 
 <section id="history"><div class="w">
 <h2>تاريخ العين وتراثها</h2>
 <p class="lead">اسم العين جاي من عيون الماء العذبة اللي خلّت الناس يستقرون فيها من آلاف السنين، وما زالت من أقدم المستوطنات المأهولة في العالم.</p>
+<details class="sec">
+<summary>اعرض المحطات</summary>
 <ol class="tl">
 <li><b>قبل 8,000 سنة</b>آثار من العصر الحجري الحديث حول جبل حفيت تشهد على أقدم الناس اللي عاشوا في المنطقة.</li>
 <li><b>حوالي 3000 قبل الميلاد</b>مقابر حفيت على شكل خلايا النحل، وبداية الاستيطان في هيلي.</li>
@@ -162,11 +167,14 @@ footer a{color:#9fd0ff}
 <li><b>2011</b>تسجيل «المواقع الثقافية في العين» (حفيت وهيلي وبدع بنت سعود والواحات) في قائمة التراث العالمي لليونسكو.</li>
 <li><b>2026</b>اختيار العين عاصمة للسياحة العربية.</li>
 </ol>
+</details>
 </div></section>
 
 <section id="food"><div class="w">
 <h2>مطاعم وكافيهات وطلعات</h2>
 <p class="lead">أسماء يحبها أهل العين وزوارها، ومطاعم عائلية، وآخر الافتتاحات.</p>
+<details class="sec">
+<summary>اعرض كل المطاعم</summary>
 <div class="cards">
 <article class="card"><span class="tag">إماراتي</span><h3>الفنار</h3><p>مطعم وكافيه بأجواء تراثية، من أكثر المطاعم تقييماً في العين، ومكان مناسب تجرّب فيه الأكلات الإماراتية.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Fanar+Restaurant+Al+Ain">افتح في الخريطة ←</a><a class="map order" href="https://www.google.com/search?q=Al+Fanar+Restaurant+Al+Ain+talabat" target="_blank" rel="noopener">اطلب أونلاين ←</a></article>
 <article class="card"><span class="tag">قهوة</span><h3>بين كوفي</h3><p>كافيه بين نخيل الواحة الصغيرة عند قصر المويجعي، ومن أحلى أماكن التصوير في المدينة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bayn+Coffee+Al+Ain">افتح في الخريطة ←</a><a class="map order" href="https://www.google.com/search?q=Bayn+Coffee+Al+Ain+talabat" target="_blank" rel="noopener">اطلب أونلاين ←</a></article>
@@ -205,6 +213,7 @@ footer a{color:#9fd0ff}
 </div>
 <p class="note">أُعلن بعد عن تاشاز وSLRP من 3فيلز وبيك باي SWK وبيتس وأوريجنز في المطارد لايف ستايل سنتر، فتأكد إذا فتحت قبل ما تروح.</p>
 <p class="note">زر «اطلب أونلاين» يدوّر لك على المطعم في طلبات، وتكمّل الطلب والدفع هناك. المطاعم تتغيّر مواعيدها وفروعها، فتأكد من الخريطة قبل ما تروح.</p>
+</details>
 </div></section>
 
 <section id="coffee"><div class="w">
@@ -417,6 +426,8 @@ footer a{color:#9fd0ff}
 <section id="malls"><div class="w">
 <h2>المولات والمراكز التجارية</h2>
 <p class="lead">وين تتسوق وتطلع مع العائلة في العين.</p>
+<details class="sec">
+<summary>اعرض كل المولات</summary>
 <div class="cards">
 <article class="card"><span class="tag">الأكبر</span><h3 dir="ltr" style="text-align:right">Bawadi Mall</h3><small style="color:var(--mut)">بوادي مول</small><p>أكبر مول في العين بأكثر من 400 محل، فيه سينما بعشر شاشات ومركز ترفيه عائلي كبير، وفندق أيلا بوادي داخله.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bawadi+Mall+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">الأقدم</span><h3 dir="ltr" style="text-align:right">Al Jimi Mall</h3><small style="color:var(--mut)">الجيمي مول</small><p>في شارع حمدان بن محمد، فيه كارفور وسينما ڤوكس وإيكيا وماجيك بلانيت للأطفال، وتشكيلة مطاعم كبيرة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Jimi+Mall">افتح في الخريطة ←</a></article>
@@ -424,15 +435,19 @@ footer a{color:#9fd0ff}
 <article class="card"><span class="tag">عائلي</span><h3 dir="ltr" style="text-align:right">Al Foah Mall</h3><small style="color:var(--mut)">الفوعة مول</small><p>أكثر من 100 محل، وفيه ألعاب سباركيز للأطفال وسينما أوسكار وبولينق.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Foah+Mall">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">الهيلي</span><h3 dir="ltr" style="text-align:right">Hili Mall</h3><small style="color:var(--mut)">هيلي مول</small><p>مول عائلي بحوالي 120 محل في شارع بني ياس، جنب فندق هيلي ريحان روتانا.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Hili+Mall+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">جديد</span><h3 dir="ltr" style="text-align:right">Al Mutarid Lifestyle Centre</h3><small style="color:var(--mut)">المطارد لايف ستايل</small><p>وجهة جديدة قريبة من حديقة الجاهلي، فيها تسوق وترفيه ومطاعم وكافيهات جديدة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Mutarid+Lifestyle+Centre">افتح في الخريطة ←</a></article>
+<article class="card"><span class="tag">المعترض</span><h3 dir="ltr" style="text-align:right">Al Mutaredh Mall</h3><small style="color:var(--mut)">المعترض مول · السوق المجتمعي</small><p>مركز تسوق من بلدية العين في منطقة المعترض، على طابقين فيه أكثر من 50 محل منها سوبرماركت وعطور وألعاب أطفال، وحوالي 20 مطعم.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Mutaredh+Mall+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">تراثي</span><h3 dir="ltr" style="text-align:right">Remal Mall</h3><small style="color:var(--mut)">رمال مول</small><p>مول بديكور تراثي فيه أكثر من 100 محل.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Remal+Mall+Al+Ain">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">تخفيضات</span><h3 dir="ltr" style="text-align:right">Barari Outlet Mall</h3><small style="color:var(--mut)">براري أوتلت مول</small><p>مول أوتلت للماركات بأسعار مخفضة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Barari+Outlet+Mall+Al+Ain">افتح في الخريطة ←</a></article>
 </div>
 <p class="note">مواعيد المولات تختلف في رمضان والإجازات.</p>
+</details>
 </div></section>
 
 <section id="hotels"><div class="w">
 <h2>فنادق العين</h2>
 <p class="lead">أشهر فنادق ومنتجعات المدينة، من وسط البلد إلى قمة جبل حفيت.</p>
+<details class="sec">
+<summary>اعرض كل الفنادق</summary>
 <div class="cards">
 <article class="card"><span class="tag">فندق وسط المدينة</span><h3 dir="ltr" style="text-align:right">Al Ain Rotana</h3><small style="color:var(--mut)">العين روتانا</small><p>فندق خمس نجوم في شارع زايد بن سلطان، فيه 246 غرفة وجناح وفيلا، وعلى بعد كيلو تقريباً من متحف العين.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ain+Rotana">افتح في الخريطة ←</a></article>
 <article class="card"><span class="tag">منتجع</span><h3 dir="ltr" style="text-align:right">Radisson Blu Hotel & Resort</h3><small style="color:var(--mut)">راديسون بلو</small><p>منتجع في قلب العين مع مسابح وسبا، وقريب من قلعة الجاهلي.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Radisson+Blu+Hotel+and+Resort+Al+Ain">افتح في الخريطة ←</a></article>
@@ -449,10 +464,13 @@ footer a{color:#9fd0ff}
 <article class="card"><span class="tag">صحراء</span><h3 dir="ltr" style="text-align:right">Telal Resort</h3><small style="color:var(--mut)">منتجع تلال</small><p>منتجع صحراوي هادي بعيد عن زحمة المدينة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Telal+Resort+Al+Ain">افتح في الخريطة ←</a></article>
 </div>
 <p class="note">الأسعار والعروض تتغير، فاحجز من موقع الفندق أو تطبيقات الحجز.</p>
+</details>
 </div></section>
 
 <footer><div class="w">دليل غير رسمي لمدينة العين · آخر تحديث: ديسمبر 2026 · المصادر: زوروا أبوظبي، دائرة الثقافة والسياحة – أبوظبي، المكتب الإعلامي لحكومة أبوظبي، بلدية العين، ناشونال جيوغرافيك</div></footer>
 <script>
+function op(){var h=location.hash;if(!h)return;var e=document.querySelector(h);if(e){var d=e.querySelector('details.sec');if(d)d.open=true;}}
+window.addEventListener('hashchange',op);op();
 function cf(){var d=document.getElementById('cd');var q=document.getElementById('cq').value.trim().toLowerCase(),a=document.getElementById('ca').value,t=0;
 document.querySelectorAll('.ag').forEach(function(g){var k=g.dataset.k,gm=!a||k===a,am=q&&k.indexOf(q)>-1,c=0;
 g.querySelectorAll('.clist a').forEach(function(l){var ok=gm&&(!q||am||l.textContent.toLowerCase().indexOf(q)>-1);l.hidden=!ok;if(ok)c++});
