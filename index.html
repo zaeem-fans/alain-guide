@@ -54,6 +54,12 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .hero svg{width:100%;height:auto;max-height:380px}
 @media(max-width:760px){.hero .w{grid-template-columns:1fr}.hero svg{order:-1;max-height:230px}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.tt{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;background:var(--deep);color:#fff;border-radius:20px;padding:18px 22px;text-decoration:none;margin-bottom:18px}
+.tt svg{width:46px;height:46px;flex-shrink:0}
+.tt .ttx{flex:999 1 220px;min-width:0}
+.tt .ttx b{display:block;font-size:19px}
+.tt .ttx small{color:#a9c6ea;font-size:15px}
+.tt .ttb{flex:1 0 auto;text-align:center;background:#4aa3ff;color:#06142a;font-weight:700;padding:11px 20px;border-radius:12px}
 .adband{padding-block:28px}
 .ad{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;border:2px dashed var(--clay);border-radius:20px;padding:22px 24px;background:var(--sand)}
 .ad .adt{flex:999 1 320px;min-width:0}
@@ -135,6 +141,11 @@ footer a{color:#9fd0ff}
 
 <!-- مساحة إعلانية: لما يجيك معلن، بدّل النص والرابط هنا -->
 <div class="adband"><div class="w">
+<a class="tt" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener">
+<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#4aa3ff"/><path d="M27 12v17.5a5.5 5.5 0 1 1-5.5-5.5" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M27 12c1 4 4 6.5 8 6.8" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+<span class="ttx"><b>تابعنا على تيك توك</b><small dir="ltr">@alainguide1</small></span>
+<span class="ttb">تابع ←</span>
+</a>
 <aside class="ad" aria-label="مساحة إعلانية">
 <div class="adt"><span class="tag">مساحة إعلانية</span><b>مطعمك أو كافيهك هنا</b><p>اعرض مشروعك قدام زوار دليل العين وأهلها.</p></div>
 <a class="adb" href="https://www.instagram.com/a_hmdoon/" target="_blank" rel="noopener">أعلن معنا ←</a>
