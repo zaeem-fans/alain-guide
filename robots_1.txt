@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zaeem-fans.github.io/alain-guide/sitemap.xml
