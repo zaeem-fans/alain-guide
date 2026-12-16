@@ -54,6 +54,13 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .hero svg{width:100%;height:auto;max-height:380px}
 @media(max-width:760px){.hero .w{grid-template-columns:1fr}.hero svg{order:-1;max-height:230px}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.adband{padding-block:28px}
+.ad{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;border:2px dashed var(--clay);border-radius:20px;padding:22px 24px;background:var(--sand)}
+.ad .adt{flex:999 1 320px;min-width:0}
+.ad .adt b{display:block;font-size:20px;margin:6px 0 4px}
+.ad .adt p{margin:0;color:var(--mut)}
+.ad a.adb{flex:1 0 auto;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px;min-height:44px;box-sizing:border-box}
+#places .card,#hotels .card,#coffee .card{background:var(--bg)}
 .card{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
 .card h3{font-size:22px;color:light-dark(var(--green),#9fd0ff)}
 .card p{margin:0;font-size:16px}
@@ -125,6 +132,14 @@ footer a{color:#9fd0ff}
 <text x="210" y="330" text-anchor="middle" fill="#ffffff" font-size="34" font-weight="700" font-family="IBM Plex Sans Arabic,system-ui,sans-serif">دليل العين</text>
 </svg>
 </div></header>
+
+<!-- مساحة إعلانية: لما يجيك معلن، بدّل النص والرابط هنا -->
+<div class="adband"><div class="w">
+<aside class="ad" aria-label="مساحة إعلانية">
+<div class="adt"><span class="tag">مساحة إعلانية</span><b>مطعمك أو كافيهك هنا</b><p>اعرض مشروعك قدام زوار دليل العين وأهلها.</p></div>
+<a class="adb" href="https://www.instagram.com/a_hmdoon/" target="_blank" rel="noopener">أعلن معنا ←</a>
+</aside>
+</div></div>
 
 <section id="places"><div class="w">
 <h2>أبرز معالم العين</h2>
