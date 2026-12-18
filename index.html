@@ -66,15 +66,15 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .ad .adt b{display:block;font-size:20px;margin:6px 0 4px}
 .ad .adt p{margin:0;color:var(--mut)}
 .ad a.adb{flex:1 0 auto;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px;min-height:44px;box-sizing:border-box}
-#places .card,#hotels .card,#coffee .card{background:var(--bg)}
+#places .card,#hubs .card,#malls .card{background:var(--bg)}
 .card{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
 .card h3{font-size:22px;color:light-dark(var(--green),#9fd0ff)}
 .card p{margin:0;font-size:16px}
 .tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--clay);border:1px solid currentColor;border-radius:999px;padding:1px 10px}
 .card a.map.order{margin-top:0;padding-top:2px;color:light-dark(#13315c,#9fd0ff)}
 .card a.map{margin-top:auto;font-size:15px;font-weight:700;text-decoration:none;padding-top:6px}
-#coffee,#places,#hotels{background:var(--sand)}
-#coffee .clist a,#coffee .csearch input,#coffee .csearch select{background:var(--bg)}
+#places,#hubs,#malls{background:var(--sand)}
+#hubs .clist a{background:var(--sand)}
 details.sec summary,details#cd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;margin:8px 0 4px}
 details.sec summary::-webkit-details-marker,details#cd summary::-webkit-details-marker{display:none}
 details.sec summary::after,details#cd summary::after{content:"▾"}
@@ -95,15 +95,9 @@ h4.area .ar{color:var(--mut);font-weight:500}
 .ch{display:flex;align-items:center;gap:12px}.ch .tag{align-self:center}
 .clist a.lg{display:grid;grid-template-columns:38px 1fr;column-gap:10px;align-items:center}
 .clist a.lg .lo{width:38px;height:38px;font-size:16px;grid-row:1/span 2}
-#hubs{border-top:1px solid var(--line)}
-.hubs{display:grid;gap:18px}
-.hub{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:10px}
-.hub h3{margin:0;font-size:24px;color:light-dark(var(--green),#9fd0ff)}
-.hub h3 small{font-size:16px;color:var(--mut);font-weight:500}
-.hub p{margin:0;font-size:16px}.hub .map{font-weight:700;text-decoration:none;font-size:15px}
-.hub h4{margin:6px 0 0;font-size:16px;color:var(--clay)}
-#hubs .clist a{background:var(--bg)}
-.hub .tag{justify-self:start}
+#hubs .card h4{margin:8px 0 0;font-size:16px;color:var(--clay)}
+#hubs .card .clist{margin-top:2px}
+#hubs .card a.map{margin-top:0}
 .clist a:hover{border-color:var(--clay)}
 h4.area{font-size:17px;color:var(--clay);margin:22px 0 8px}
 h3.sub{font-size:24px;margin:40px 0 14px}
@@ -241,12 +235,15 @@ footer a{color:#9fd0ff}
 <section id="hubs"><div class="w">
 <h2>ساحات الأكل والقهوة</h2>
 <p class="lead">ثلاث وجهات أكل وقهوة في الهواء الطلق، وتحت كل وحدة المحلات اللي فيها.</p>
-<div class="hubs">
-<article class="hub"><span class="tag">الطوية</span><h3>سايد <small dir="ltr">SYDE</small></h3><p>وجهة أكل وقهوة في الهواء الطلق، محلاتها حاويات ووحدات درايف ثرو. المكان واسع ومفتوح وأجواءه حلوة، بس الأسعار شوي غالية.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Syde+Al+Ain+Towayya">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Syde+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=TRIO+Syde+Al+Ain"><b dir="ltr">TRIO</b><small>تريو</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tru+Boutique+Cafe+Syde+Al+Ain"><b dir="ltr">Tru Boutique Cafe</b><small>ترو بوتيك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Feels+Syde+Al+Ain"><b dir="ltr">Feels</b><small>فيلز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Cr%C3%A8me+Syde+Al+Ain"><b dir="ltr">Crème</b><small>كريم</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Mid-dle+Syde+Al+Ain"><b dir="ltr">Mid-dle</b><small>ميدل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hidden+Cafe+Syde+Al+Ain"><b dir="ltr">Hidden Cafe</b><small>هيدن كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Krush+Burger+Syde+Al+Ain"><b dir="ltr">Krush Burger</b><small>كرش برجر</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=FLARE+Syde+Al+Ain"><b dir="ltr">FLARE</b><small>فلير</small></a></div></article>
-<article class="hub"><span class="tag">نعمة، قريب من جبل حفيت</span><h3>سبوت نعمة <small dir="ltr">Spot Ni'ma</small></h3><p>حديقة فود ترك فيها حوالي 15 عربة أكل وميني ماركت، وتطلب فيها من سيارتك أو تنزل وتجلس. فيها ألعاب أطفال وجلسات، وتبعد دقايق عن حديقة الحيوانات.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Spot+Neima+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Around+The+Block+Spot+Neima+Al+Ain"><b dir="ltr">Around The Block</b><small>أراوند ذا بلوك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHOT+Spot+Neima+Al+Ain"><b dir="ltr">SHOT</b><small>شوت</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Dots+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Dots Cafe</b><small>دوتس</small></a></div></article>
-<article class="hub"><span class="tag">زاخر، شارع العهد</span><h3>الغاف ووك <small dir="ltr">Al Ghaf Walk</small></h3><p>ممشى بين أشجار الغاف فيه مطاعم وكافيهات وعربات حلويات ومشروبات. في الشتاء ينظّم فعالية «Winter Tales»، وتفتح فيها كافيهات مؤقتة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ghaf+Walk+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mara+Lounge+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Mara Lounge</b><small>مارا لاونج</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Labelle+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Labelle</b><small>لابيل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Fruitmania+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Fruitmania</b><small>فروت مانيا</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">McDonald's</b><small>ماكدونالدز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=dips+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">dips</b><small>دبس · مؤقت بالشتاء</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=ORTO+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">ORTO</b><small>أورتو · مؤقت بالشتاء</small></a></div></article>
+<details class="sec">
+<summary>اعرض كل الساحات</summary>
+<div class="cards">
+<article class="card"><span class="tag">الطوية</span><h3>سايد</h3><small style="color:var(--mut)" dir="ltr">SYDE</small><p>وجهة أكل وقهوة في الهواء الطلق، محلاتها حاويات ووحدات درايف ثرو. المكان واسع ومفتوح وأجواءه حلوة، بس الأسعار شوي غالية.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Syde+Al+Ain+Towayya">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Syde+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=TRIO+Syde+Al+Ain"><b dir="ltr">TRIO</b><small>تريو</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tru+Boutique+Cafe+Syde+Al+Ain"><b dir="ltr">Tru Boutique Cafe</b><small>ترو بوتيك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Feels+Syde+Al+Ain"><b dir="ltr">Feels</b><small>فيلز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Cr%C3%A8me+Syde+Al+Ain"><b dir="ltr">Crème</b><small>كريم</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Mid-dle+Syde+Al+Ain"><b dir="ltr">Mid-dle</b><small>ميدل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hidden+Cafe+Syde+Al+Ain"><b dir="ltr">Hidden Cafe</b><small>هيدن كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Krush+Burger+Syde+Al+Ain"><b dir="ltr">Krush Burger</b><small>كرش برجر</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=FLARE+Syde+Al+Ain"><b dir="ltr">FLARE</b><small>فلير</small></a></div></article>
+<article class="card"><span class="tag">نعمة، قريب من جبل حفيت</span><h3>سبوت نعمة</h3><small style="color:var(--mut)" dir="ltr">Spot Ni'ma</small><p>حديقة فود ترك فيها حوالي 15 عربة أكل وميني ماركت، وتطلب فيها من سيارتك أو تنزل وتجلس. فيها ألعاب أطفال وجلسات، وتبعد دقايق عن حديقة الحيوانات.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Spot+Neima+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Around+The+Block+Spot+Neima+Al+Ain"><b dir="ltr">Around The Block</b><small>أراوند ذا بلوك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHOT+Spot+Neima+Al+Ain"><b dir="ltr">SHOT</b><small>شوت</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Dots+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Dots Cafe</b><small>دوتس</small></a></div></article>
+<article class="card"><span class="tag">زاخر، شارع العهد</span><h3>الغاف ووك</h3><small style="color:var(--mut)" dir="ltr">Al Ghaf Walk</small><p>ممشى بين أشجار الغاف فيه مطاعم وكافيهات وعربات حلويات ومشروبات. في الشتاء ينظّم فعالية «Winter Tales»، وتفتح فيها كافيهات مؤقتة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ghaf+Walk+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mara+Lounge+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Mara Lounge</b><small>مارا لاونج</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Labelle+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Labelle</b><small>لابيل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Fruitmania+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Fruitmania</b><small>فروت مانيا</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">McDonald's</b><small>ماكدونالدز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=dips+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">dips</b><small>دبس · مؤقت بالشتاء</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=ORTO+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">ORTO</b><small>أورتو · مؤقت بالشتاء</small></a></div></article>
 </div>
 <p class="note">المحلات في هالوجهات تتبدّل، والمؤقتة تفتح بالشتاء بس، فتأكد من الخريطة قبل ما تروح.</p>
+</details>
 </div></section>
 
 <section id="coffee"><div class="w">
