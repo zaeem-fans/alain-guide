@@ -54,18 +54,17 @@ nav b{font-family:"IBM Plex Sans Arabic";font-weight:700;font-size:21px;display:
 .hero svg{width:100%;height:auto;max-height:380px}
 @media(max-width:760px){.hero .w{grid-template-columns:1fr}.hero svg{order:-1;max-height:230px}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
-.tt{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;background:var(--deep);color:#fff;border-radius:20px;padding:18px 22px;text-decoration:none;margin-bottom:18px}
-.tt svg{width:46px;height:46px;flex-shrink:0}
-.tt .ttx{flex:999 1 220px;min-width:0}
-.tt .ttx b{display:block;font-size:19px}
-.tt .ttx small{color:#a9c6ea;font-size:15px}
-.tt .ttb{flex:1 0 auto;text-align:center;background:#4aa3ff;color:#06142a;font-weight:700;padding:11px 20px;border-radius:12px}
-.adband{padding-block:28px}
-.ad{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;border:2px dashed var(--clay);border-radius:20px;padding:22px 24px;background:var(--sand)}
-.ad .adt{flex:999 1 320px;min-width:0}
-.ad .adt b{display:block;font-size:20px;margin:6px 0 4px}
-.ad .adt p{margin:0;color:var(--mut)}
-.ad a.adb{flex:1 0 auto;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px;min-height:44px;box-sizing:border-box}
+.topbar{background:var(--deep);padding-block:12px;border-top:1px solid #1d3558}
+.topbar .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tb{display:flex;align-items:center;gap:12px;border-radius:16px;padding:12px 14px;text-decoration:none;min-height:64px;box-sizing:border-box}
+.tb svg{width:40px;height:40px;flex-shrink:0}
+.tb .tbx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.tb .tbx b{font-size:16px}.tb .tbx small{text-align:right;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb .tbb{flex-shrink:0;font-weight:700;font-size:14px;padding:8px 14px;border-radius:10px}
+.tb.tt{background:#13315c;color:#fff;border:1px solid #2a4f80}.tb.tt small{color:#a9c6ea}.tb.tt .tbb{background:#4aa3ff;color:#06142a}
+.tb.ad{background:transparent;color:#cfe3ff;border:2px dashed #4aa3ff}.tb.ad b{color:#fff}.tb.ad small{color:#a9c6ea}.tb.ad .tbb{background:#fff;color:#0b1f3a}
+.tb:hover{filter:brightness(1.1)}.tb:focus-visible{outline:3px solid #4aa3ff;outline-offset:2px}
+@media(max-width:620px){.topbar .w{gap:8px}.tb{flex-direction:column;align-items:flex-start;gap:6px;padding:10px 12px}.tb svg{width:32px;height:32px}.tb .tbb{align-self:stretch;text-align:center}}
 #places .card,#hubs .card,#malls .card{background:var(--bg)}
 .card{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
 .card h3{font-size:22px;color:light-dark(var(--green),#9fd0ff)}
@@ -133,6 +132,20 @@ footer a{color:#9fd0ff}
 <small>دليل غير رسمي لمدينة العين</small>
 </aside>
 
+<!-- الشريط العلوي: حساب التيك توك يمين، والمساحة الإعلانية يسار. لما يجيك معلن، بدّل النص والرابط في خانة الإعلان -->
+<div class="topbar"><div class="w">
+<a class="tb tt" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener">
+<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#4aa3ff"/><path d="M27 12v17.5a5.5 5.5 0 1 1-5.5-5.5" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M27 12c1 4 4 6.5 8 6.8" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+<span class="tbx"><b>تابعنا على تيك توك</b><small dir="ltr">@alainguide1</small></span>
+<span class="tbb">تابع</span>
+</a>
+<a class="tb ad" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener" aria-label="مساحة إعلانية: أعلن معنا">
+<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="6 5"/><path d="M15 27v-6l14-6v18l-14-6zM15 27h-2a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h2M19 28l2 7h3" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<span class="tbx"><b>مساحة إعلانية</b><small>مطعمك أو كافيهك هنا</small></span>
+<span class="tbb">أعلن معنا</span>
+</a>
+</div></div>
+
 <header class="hero"><div class="w">
 <div>
 <p class="k">إمارة أبوظبي · مدينة الحدائق</p>
@@ -148,18 +161,6 @@ footer a{color:#9fd0ff}
 </svg>
 </div></header>
 
-<!-- مساحة إعلانية: لما يجيك معلن، بدّل النص والرابط هنا -->
-<div class="adband"><div class="w">
-<a class="tt" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener">
-<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#4aa3ff"/><path d="M27 12v17.5a5.5 5.5 0 1 1-5.5-5.5" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M27 12c1 4 4 6.5 8 6.8" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-<span class="ttx"><b>تابعنا على تيك توك</b><small dir="ltr">@alainguide1</small></span>
-<span class="ttb">تابع ←</span>
-</a>
-<aside class="ad" aria-label="مساحة إعلانية">
-<div class="adt"><span class="tag">مساحة إعلانية</span><b>مطعمك أو كافيهك هنا</b><p>اعرض مشروعك قدام زوار دليل العين وأهلها.</p></div>
-<a class="adb" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener">أعلن معنا ←</a>
-</aside>
-</div></div>
 
 <section id="places"><div class="w">
 <h2>أبرز معالم العين</h2>
