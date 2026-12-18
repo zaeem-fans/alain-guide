@@ -16,6 +16,13 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='24' fill='%2313315c'/><circle cx='62' cy='30' r='10' fill='%234aa3ff'/><path d='M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36' stroke='white' stroke-width='6' fill='none' stroke-linecap='round'/></svg>">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="دليل العين">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -97,6 +104,17 @@ h4.area .ar{color:var(--mut);font-weight:500}
 #hubs .card h4{margin:8px 0 0;font-size:16px;color:var(--clay)}
 #hubs .card .clist{margin-top:2px}
 #hubs .card a.map{margin-top:0}
+.navr{display:flex;align-items:center;gap:10px}
+.ibtn{display:none;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:12px;border:1px solid #2a4f80;background:#13315c;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.ibtn svg{width:20px;height:20px;color:#4aa3ff}
+.ibtn.on{display:inline-flex}
+.side button.sib{display:none;align-items:center;gap:14px;color:#dbe7f5;background:none;border:0;padding:13px 12px;border-radius:12px;font:inherit;font-size:18px;text-align:start;cursor:pointer;width:100%}
+.side button.sib.on{display:flex}.side button.sib svg{width:24px;height:24px;flex-shrink:0;color:var(--sun)}
+.idlg{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;padding:16px}
+.idlg.on{display:flex}
+.idlg .box{background:var(--bg);color:var(--ink);border-radius:20px;padding:22px;max-width:420px;width:100%;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.idlg h3{margin:0 0 10px;font-size:20px}.idlg ol{margin:0 0 16px;padding-inline-start:20px;line-height:2}
+.idlg button{width:100%;min-height:48px;border-radius:12px;border:0;background:var(--green);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
 .clist a:hover{border-color:var(--clay)}
 h4.area{font-size:17px;color:var(--clay);margin:22px 0 8px}
 h3.sub{font-size:24px;margin:40px 0 14px}
@@ -118,7 +136,7 @@ footer a{color:#9fd0ff}
 <input type="checkbox" id="mnu" hidden>
 <nav><div class="w">
 <b><svg width="34" height="34" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="24" fill="#13315c" stroke="#4aa3ff" stroke-width="3"/><circle cx="62" cy="30" r="10" fill="#4aa3ff"/><path d="M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36 M48 42 C52 34 50 26 44 20" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 80 H82" stroke="#4aa3ff" stroke-width="4" stroke-linecap="round"/></svg>دليل العين</b>
-<label for="mnu" class="mbtn" aria-label="فتح القائمة"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+<span class="navr"><button type="button" class="ibtn" id="ibtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>ثبّت التطبيق</button><label for="mnu" class="mbtn" aria-label="فتح القائمة"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label></span>
 </div></nav>
 <label for="mnu" class="mbg" aria-hidden="true"></label>
 <aside class="side" aria-label="أقسام الموقع">
@@ -129,6 +147,7 @@ footer a{color:#9fd0ff}
 <a href="#coffee" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>القهوة المختصة</a>
 <a href="#malls" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>المولات</a>
 <a href="#hotels" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg>الفنادق</a>
+<button type="button" class="sib" id="sib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>ثبّت التطبيق على جوالك</button>
 <small>دليل غير رسمي لمدينة العين</small>
 </aside>
 
@@ -473,6 +492,11 @@ footer a{color:#9fd0ff}
 </div></section>
 
 <footer><div class="w">دليل غير رسمي لمدينة العين · آخر تحديث: ديسمبر 2026 · المصادر: زوروا أبوظبي، دائرة الثقافة والسياحة – أبوظبي، المكتب الإعلامي لحكومة أبوظبي، بلدية العين، ناشونال جيوغرافيك</div></footer>
+<div class="idlg" id="idlg" role="dialog" aria-modal="true" aria-labelledby="idt"><div class="box">
+<h3 id="idt">ثبّت دليل العين على الآيفون</h3>
+<ol><li>اضغط زر المشاركة <b>⬆︎</b> في سفاري.</li><li>اختر <b>«إضافة إلى الشاشة الرئيسية»</b>.</li><li>اضغط <b>«إضافة»</b>، وبتطلع أيقونة النخلة على شاشتك.</li></ol>
+<button type="button" id="idx">تمام</button>
+</div></div>
 <script>
 function op(){var h=location.hash;if(!h)return;var e=document.querySelector(h);if(e){var d=e.querySelector('details.sec');if(d)d.open=true;}}
 window.addEventListener('hashchange',op);op();
@@ -500,6 +524,21 @@ var k=(a&&nm(a))||h.textContent,b=badge(k,h.textContent.trim()),r=document.creat
 if(t){c.insertBefore(r,t);r.appendChild(t);}else c.insertBefore(r,c.firstChild);});
 document.querySelectorAll('#coffee .clist a,#hubs .clist a').forEach(function(a){var b=a.querySelector('b');if(!b)return;var k=b.textContent.trim();
 a.classList.add('lg');a.insertBefore(badge(k,k),a.firstChild);});
+
+/* تطبيق الويب: تسجيل ملف العمل بدون نت، وزر التثبيت */
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}
+(function(){var dp=null,b1=document.getElementById('ibtn'),b2=document.getElementById('sib'),dg=document.getElementById('idlg');
+var sa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(sa)return;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function show(){b1.classList.add('on');b2.classList.add('on')}
+function hide(){b1.classList.remove('on');b2.classList.remove('on')}
+if(ios)show();
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;show()});
+addEventListener('appinstalled',function(){dp=null;hide()});
+function go(){document.getElementById('mnu').checked=false;if(dp){dp.prompt();dp.userChoice.then(function(){dp=null;hide()})}else if(ios){dg.classList.add('on')}}
+b1.addEventListener('click',go);b2.addEventListener('click',go);
+document.getElementById('idx').addEventListener('click',function(){dg.classList.remove('on')});
+dg.addEventListener('click',function(e){if(e.target===dg)dg.classList.remove('on')});})();
 </script>
 </body>
 </html>
