@@ -95,6 +95,15 @@ h4.area .ar{color:var(--mut);font-weight:500}
 .ch{display:flex;align-items:center;gap:12px}.ch .tag{align-self:center}
 .clist a.lg{display:grid;grid-template-columns:38px 1fr;column-gap:10px;align-items:center}
 .clist a.lg .lo{width:38px;height:38px;font-size:16px;grid-row:1/span 2}
+#hubs{border-top:1px solid var(--line)}
+.hubs{display:grid;gap:18px}
+.hub{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:10px}
+.hub h3{margin:0;font-size:24px;color:light-dark(var(--green),#9fd0ff)}
+.hub h3 small{font-size:16px;color:var(--mut);font-weight:500}
+.hub p{margin:0;font-size:16px}.hub .map{font-weight:700;text-decoration:none;font-size:15px}
+.hub h4{margin:6px 0 0;font-size:16px;color:var(--clay)}
+#hubs .clist a{background:var(--bg)}
+.hub .tag{justify-self:start}
 .clist a:hover{border-color:var(--clay)}
 h4.area{font-size:17px;color:var(--clay);margin:22px 0 8px}
 h3.sub{font-size:24px;margin:40px 0 14px}
@@ -123,6 +132,7 @@ footer a{color:#9fd0ff}
 <div class="hd">الأقسام<label for="mnu" class="x" aria-label="إغلاق القائمة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></label></div>
 <a href="#places" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>المعالم</a>
 <a href="#food" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2M12 3v2"/></svg>المطاعم</a>
+<a href="#hubs" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2-5H5z"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg>سايد وسبوت والغاف ووك</a>
 <a href="#coffee" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>القهوة المختصة</a>
 <a href="#malls" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>المولات</a>
 <a href="#hotels" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg>الفنادق</a>
@@ -226,6 +236,17 @@ footer a{color:#9fd0ff}
 <p class="note">أُعلن بعد عن تاشاز وSLRP من 3فيلز وبيك باي SWK وبيتس وأوريجنز في المعترض مول، فتأكد إذا فتحت قبل ما تروح.</p>
 <p class="note">زر «اطلب أونلاين» يدوّر لك على المطعم في طلبات، وتكمّل الطلب والدفع هناك. المطاعم تتغيّر مواعيدها وفروعها، فتأكد من الخريطة قبل ما تروح.</p>
 </details>
+</div></section>
+
+<section id="hubs"><div class="w">
+<h2>سايد وسبوت والغاف ووك</h2>
+<p class="lead">ثلاث وجهات أكل وقهوة في الهواء الطلق، وتحت كل وحدة المحلات اللي فيها.</p>
+<div class="hubs">
+<article class="hub"><span class="tag">الطوية</span><h3>سايد <small dir="ltr">SYDE</small></h3><p>وجهة أكل وقهوة في الهواء الطلق، محلاتها حاويات ووحدات درايف ثرو. المكان واسع ومفتوح وأجواءه حلوة، بس الأسعار شوي غالية.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Syde+Al+Ain+Towayya">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Syde+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=TRIO+Syde+Al+Ain"><b dir="ltr">TRIO</b><small>تريو</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tru+Boutique+Cafe+Syde+Al+Ain"><b dir="ltr">Tru Boutique Cafe</b><small>ترو بوتيك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Feels+Syde+Al+Ain"><b dir="ltr">Feels</b><small>فيلز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Cr%C3%A8me+Syde+Al+Ain"><b dir="ltr">Crème</b><small>كريم</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Mid-dle+Syde+Al+Ain"><b dir="ltr">Mid-dle</b><small>ميدل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hidden+Cafe+Syde+Al+Ain"><b dir="ltr">Hidden Cafe</b><small>هيدن كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Krush+Burger+Syde+Al+Ain"><b dir="ltr">Krush Burger</b><small>كرش برجر</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=FLARE+Syde+Al+Ain"><b dir="ltr">FLARE</b><small>فلير</small></a></div></article>
+<article class="hub"><span class="tag">نعمة، قريب من جبل حفيت</span><h3>سبوت نعمة <small dir="ltr">Spot Ni'ma</small></h3><p>حديقة فود ترك فيها حوالي 15 عربة أكل وميني ماركت، وتطلب فيها من سيارتك أو تنزل وتجلس. فيها ألعاب أطفال وجلسات، وتبعد دقايق عن حديقة الحيوانات.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Spot+Neima+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Saddle+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Saddle Cafe</b><small>سادل كافيه</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Around+The+Block+Spot+Neima+Al+Ain"><b dir="ltr">Around The Block</b><small>أراوند ذا بلوك</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=SHOT+Spot+Neima+Al+Ain"><b dir="ltr">SHOT</b><small>شوت</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Dots+Cafe+Spot+Neima+Al+Ain"><b dir="ltr">Dots Cafe</b><small>دوتس</small></a></div></article>
+<article class="hub"><span class="tag">زاخر، شارع العهد</span><h3>الغاف ووك <small dir="ltr">Al Ghaf Walk</small></h3><p>ممشى بين أشجار الغاف فيه مطاعم وكافيهات وعربات حلويات ومشروبات. في الشتاء ينظّم فعالية «Winter Tales»، وتفتح فيها كافيهات مؤقتة.</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Ghaf+Walk+Al+Ain">افتح في الخريطة ←</a><h4>المطاعم والكافيهات فيه</h4><div class="clist"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mara+Lounge+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Mara Lounge</b><small>مارا لاونج</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Labelle+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Labelle</b><small>لابيل</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Fruitmania+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">Fruitmania</b><small>فروت مانيا</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=McDonald%27s+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">McDonald's</b><small>ماكدونالدز</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=dips+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">dips</b><small>دبس · مؤقت بالشتاء</small></a><a href="https://www.google.com/maps/search/?api=1&amp;query=ORTO+Al+Ghaf+Walk+Al+Ain"><b dir="ltr">ORTO</b><small>أورتو · مؤقت بالشتاء</small></a></div></article>
+</div>
+<p class="note">المحلات في هالوجهات تتبدّل، والمؤقتة تفتح بالشتاء بس، فتأكد من الخريطة قبل ما تروح.</p>
 </div></section>
 
 <section id="coffee"><div class="w">
@@ -479,7 +500,7 @@ return d;}
 document.querySelectorAll('#food .card').forEach(function(c){var a=c.querySelector('a.map'),h=c.querySelector('h3'),t=c.querySelector('.tag');if(!h)return;
 var k=(a&&nm(a))||h.textContent,b=badge(k,h.textContent.trim()),r=document.createElement('div');r.className='ch';r.appendChild(b);
 if(t){c.insertBefore(r,t);r.appendChild(t);}else c.insertBefore(r,c.firstChild);});
-document.querySelectorAll('#coffee .clist a').forEach(function(a){var b=a.querySelector('b');if(!b)return;var k=b.textContent.trim();
+document.querySelectorAll('#coffee .clist a,#hubs .clist a').forEach(function(a){var b=a.querySelector('b');if(!b)return;var k=b.textContent.trim();
 a.classList.add('lg');a.insertBefore(badge(k,k),a.firstChild);});
 </script>
 </body>
