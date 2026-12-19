@@ -132,6 +132,33 @@ footer{background:#071427;color:#c3d3e8;padding-block:26px;font-size:14px}
 footer a{color:#9fd0ff}
 </style>
 <style id="tabs-css">#places{--ac:#2f6f3e;--acd:#7fd19a}#food{--ac:#b0413e;--acd:#ff9a8f}#hubs{--ac:#8a4b1f;--acd:#f0b080}#coffee{--ac:#7a2e5c;--acd:#f0a0cc}#malls{--ac:#6b3fa0;--acd:#c7a4ff}#deals{--ac:#a8761a;--acd:#f2c66b}#hotels{--ac:#245b8f;--acd:#9fd0ff}section[id] h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;margin-top:10px;background:light-dark(var(--ac,var(--clay)),var(--acd,var(--sky,#9fd0ff)))}section[id] .tag{color:light-dark(var(--ac,var(--clay)),var(--acd,#7db7ff))}section[id] .card{border-top:4px solid light-dark(var(--ac,var(--line)),var(--acd,var(--line)))}section[id] details.sec summary{background:var(--ac,var(--green))}.tabset>input{position:absolute;opacity:0;pointer-events:none}.tbar{display:flex;gap:6px;padding:4px 0 16px;overflow-x:auto;scrollbar-width:none}.tbar::-webkit-scrollbar{display:none}.tbar label{flex:1 0 auto;justify-content:center;display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 9px;border-radius:12px;border:1.5px solid light-dark(var(--ac),var(--acd));color:var(--ink);font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}.tbar label b{font-size:12px;opacity:.7}.tp{display:none}.tabset>input:nth-of-type(1):checked~div:nth-of-type(2){display:block}.tabset>input:nth-of-type(1):checked~.tbar label:nth-child(1){background:var(--ac);border-color:var(--ac);color:#fff}.tabset>input:nth-of-type(2):checked~div:nth-of-type(3){display:block}.tabset>input:nth-of-type(2):checked~.tbar label:nth-child(2){background:var(--ac);border-color:var(--ac);color:#fff}.tabset>input:nth-of-type(3):checked~div:nth-of-type(4){display:block}.tabset>input:nth-of-type(3):checked~.tbar label:nth-child(3){background:var(--ac);border-color:var(--ac);color:#fff}.tabset>input:nth-of-type(4):checked~div:nth-of-type(5){display:block}.tabset>input:nth-of-type(4):checked~.tbar label:nth-child(4){background:var(--ac);border-color:var(--ac);color:#fff}.tabset>input:nth-of-type(5):checked~div:nth-of-type(6){display:block}.tabset>input:nth-of-type(5):checked~.tbar label:nth-child(5){background:var(--ac);border-color:var(--ac);color:#fff}.tabset>input:focus-visible~.tbar{outline:2px solid var(--ac);outline-offset:4px;border-radius:12px}section[id] details.sec>summary{margin-bottom:14px}.topbar .w{grid-template-columns:minmax(0,440px);justify-content:center}.topbar .tb.tt{flex-direction:row;align-items:center;gap:12px;padding:12px 16px}.topbar .tb.tt svg{width:40px;height:40px}</style>
+<style id="feat-css">
+.gs{background:var(--bg);border-bottom:1px solid var(--line);padding-block:18px}
+.gsrow{display:flex;gap:8px}
+.gs input{flex:1;min-width:0;min-height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--sand);color:var(--ink);padding:0 16px;font:inherit;font-size:16px}
+.gs input:focus{outline:2px solid var(--sun);outline-offset:1px}
+.gfav{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:50px;padding:0 14px;border-radius:14px;border:1.5px solid #f2c14e;background:transparent;color:var(--ink);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.gfav svg{width:18px;height:18px;color:#f2c14e}
+.gfav b{font-size:12px;opacity:.75}
+.gfav[aria-pressed="true"]{background:#f2c14e;color:#06142a}.gfav[aria-pressed="true"] svg{color:#06142a}
+.gsn{margin:8px 0 0;color:var(--mut);font-size:14px;min-height:1.2em}
+.gres{display:grid;gap:8px;margin-top:6px}
+.gr{display:flex;align-items:center;gap:10px;background:var(--sand);border:1px solid var(--line);border-inline-start:4px solid var(--ac,var(--clay));border-radius:12px;padding:10px 12px}
+.gr .gt{flex:1;min-width:0}
+.gr .gt b{display:block;font-size:16px;color:var(--ink)}
+.gr .gt small{display:block;font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gr .gc{font-size:11.5px;font-weight:700;color:light-dark(var(--ac,var(--clay)),var(--acd,#7db7ff))}
+.gr a,.gr button{flex:0 0 auto;font:inherit;font-size:13px;font-weight:700;border-radius:10px;padding:7px 10px;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.cact{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;padding-top:10px;border-top:1px dashed var(--line)}
+.cact button{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.cact svg{width:16px;height:16px}
+.cact .fv.on{background:#f2c14e;border-color:#f2c14e;color:#06142a}
+.cact .rp{color:var(--mut)}
+.card.flash{animation:fl 1.6s ease}
+@keyframes fl{0%,40%{box-shadow:0 0 0 4px #f2c14e}100%{box-shadow:0 0 0 0 transparent}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#0b1f3a;color:#fff;border:1px solid #2a4f80;border-radius:14px;padding:12px 16px;font-size:14px;max-width:min(92vw,420px);text-align:center;opacity:0;transition:.25s;z-index:99;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+</style>
 </head>
 <body>
 <input type="checkbox" id="mnu" hidden>
@@ -162,6 +189,16 @@ footer a{color:#9fd0ff}
 </a>
 </div></div>
 
+<!-- البحث في الدليل كامل + المفضلة -->
+<div class="gs" id="gs"><div class="w">
+<label for="gq" class="sr">ابحث في الدليل</label>
+<div class="gsrow">
+<input id="gq" type="search" placeholder="ابحث في الدليل: بوادي، سوشي، فندق، جبل حفيت…" autocomplete="off">
+<button type="button" class="gfav" id="gfav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z" fill="currentColor"/></svg>المفضلة <b id="gfn">0</b></button>
+</div>
+<p class="gsn" id="gsn" aria-live="polite"></p>
+<div class="gres" id="gres"></div>
+</div></div>
 <header class="hero"><div class="w">
 <div>
 <p class="k">إمارة أبوظبي · مدينة الحدائق</p>
@@ -176,6 +213,7 @@ footer a{color:#9fd0ff}
 <text x="210" y="330" text-anchor="middle" fill="#ffffff" font-size="34" font-weight="700" font-family="IBM Plex Sans Arabic,system-ui,sans-serif">دليل العين</text>
 </svg>
 </div></header>
+
 
 
 <section id="places"><div class="w">
@@ -613,6 +651,70 @@ function go(){document.getElementById('mnu').checked=false;if(dp){dp.prompt();dp
 b1.addEventListener('click',go);b2.addEventListener('click',go);
 document.getElementById('idx').addEventListener('click',function(){dg.classList.remove('on')});
 dg.addEventListener('click',function(e){if(e.target===dg)dg.classList.remove('on')});})();
+</script>
+<script>
+/* البحث في الدليل + المفضلة + المشاركة + التبليغ
+   لو تبي التبليغ يوصلك واتساب، حط رقمك هنا بالصيغة الدولية بدون + (مثال: "9715XXXXXXXX")، ولو خليته فاضي ينسخ الرسالة ويفتح حساب التيك توك */
+var REPORT_WA="";
+var TIKTOK="https://www.tiktok.com/@alainguide1";
+(function(){
+var SECS=['places','food','hubs','malls','deals','hotels'];
+var KW={places:'معلم معالم سياحه اماكن',food:'مطعم مطاعم اكل كافيه',hubs:'ساحه اكل قهوه',malls:'مول مولات سوق تسوق',deals:'تخفيضات محل محلات تسوق',hotels:'فندق فنادق منتجع اقامه سكن'};
+function norm(t){return (t||'').toLowerCase().replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim();}
+function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'[]');localStorage.setItem(k,JSON.stringify(v));}catch(e){return v===undefined?[]:null;}}
+var favs=ls('ag_favs')||[];
+var I={star:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z" fill="currentColor"/></svg>',
+share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>',
+flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>'};
+var items=[];
+function toast(m){var t=document.querySelector('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.appendChild(t);}t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},3200);}
+function secTitle(sec){var h=sec.querySelector('h2');return h?h.textContent.trim():'';}
+SECS.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;var st=secTitle(sec);
+ sec.querySelectorAll('article.card').forEach(function(c){var h=c.querySelector('h3');if(!h)return;var name=h.textContent.trim();
+  var key=id+'|'+name;if(items.some(function(x){return x.key===key}))key+='#2';
+  var sm=c.querySelector('small'),tg=c.querySelector('.tag'),mp=c.querySelector('a.map');
+  var it={key:key,name:name,sub:(sm?sm.textContent.trim():'')||(tg?tg.textContent.trim():''),sec:id,st:st,map:mp?mp.href:'',el:c,txt:norm(name+' '+c.textContent+' '+st+' '+(KW[id]||''))};
+  items.push(it);c.dataset.key=key;
+  var row=document.createElement('div');row.className='cact';
+  row.innerHTML='<button type="button" class="fv" aria-pressed="false">'+I.star+'<span>حفظ</span></button><button type="button" class="sh">'+I.share+'مشاركة</button><button type="button" class="rp">'+I.flag+'بلّغ إذا مسكّر</button>';
+  c.appendChild(row);
+ });
+});
+var cd=document.getElementById('cd');
+if(cd)cd.querySelectorAll('.ag').forEach(function(g){var ar=g.querySelector('h4');var area=ar?ar.textContent.replace(/\s+/g,' ').trim():'';
+ g.querySelectorAll('.clist a').forEach(function(a){var b=a.querySelector('b'),s=a.querySelector('small');var name=b?b.textContent.trim():a.textContent.trim();
+  items.push({key:'coffee|'+name+'|'+area,name:name,sub:(s?s.textContent.trim()+' · ':'')+area,sec:'coffee',st:'القهوة المختصة',map:a.href,el:a,coffee:1,txt:norm(a.textContent+' '+area+' قهوه كافيه')});});});
+function byKey(k){for(var i=0;i<items.length;i++)if(items[i].key===k)return items[i];}
+function paintFav(){document.querySelectorAll('article.card[data-key]').forEach(function(c){var on=favs.indexOf(c.dataset.key)>-1,b=c.querySelector('.cact .fv');if(!b)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'محفوظ':'حفظ';});document.getElementById('gfn').textContent=favs.length;}
+function goTo(it){var el=it.el;if(it.coffee){if(cd)cd.open=true;el.hidden=false;var g=el.closest('.ag');if(g)g.hidden=false;}
+ var d=el.closest('details');if(d)d.open=true;
+ var tp=el.closest('.tp');if(tp){var ts=tp.parentNode,tps=[].slice.call(ts.querySelectorAll(':scope>.tp')),ins=ts.querySelectorAll(':scope>input');var n=tps.indexOf(tp);if(ins[n])ins[n].checked=true;}
+ setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');},60);}
+var gres=document.getElementById('gres'),gsn=document.getElementById('gsn'),gq=document.getElementById('gq'),gfav=document.getElementById('gfav');
+function render(list,msg){gres.innerHTML='';gsn.textContent=msg;list.slice(0,40).forEach(function(it){var r=document.createElement('div');r.className='gr';var sec=document.getElementById(it.sec);if(sec){var cs=getComputedStyle(sec);r.style.setProperty('--ac',cs.getPropertyValue('--ac'));r.style.setProperty('--acd',cs.getPropertyValue('--acd'));}
+ r.innerHTML='<div class="gt"><span class="gc"></span><b></b><small></small></div>'+(it.map?'<a target="_blank" rel="noopener">الخريطة</a>':'')+'<button type="button">اعرض</button>';
+ r.querySelector('.gc').textContent=it.st;r.querySelector('b').textContent=it.name;r.querySelector('small').textContent=it.sub;if(it.map)r.querySelector('a').href=it.map;
+ r.querySelector('button').onclick=function(){goTo(it)};gres.appendChild(r);});
+ if(list.length>40)gsn.textContent=msg+' (نعرض أول 40، اكتب أكثر عشان تضيّق البحث)';}
+function search(){var q=norm(gq.value);gfav.setAttribute('aria-pressed','false');if(q.length<2){render([],q?'اكتب حرفين أو أكثر':'');return;}
+ var w=q.split(' ');var res=items.filter(function(it){return w.every(function(x){return it.txt.indexOf(x)>-1})});
+ res.sort(function(a,b){return (norm(b.name).indexOf(q)>-1)-(norm(a.name).indexOf(q)>-1)||(a.coffee?1:0)-(b.coffee?1:0)});
+ render(res,res.length?('لقينا '+res.length+' نتيجة'):'ما لقينا شي، جرّب كلمة ثانية');}
+gq.addEventListener('input',search);
+gfav.addEventListener('click',function(){var on=gfav.getAttribute('aria-pressed')!=='true';if(!on){gfav.setAttribute('aria-pressed','false');render([],'');return;}
+ gq.value='';gfav.setAttribute('aria-pressed','true');var list=favs.map(byKey).filter(Boolean);render(list,list.length?('عندك '+list.length+' مكان محفوظ'):'ما حفظت أي مكان للحين. اضغط «حفظ» تحت أي مكان يعجبك');});
+document.addEventListener('click',function(e){var b=e.target.closest('.cact button');if(!b)return;var c=b.closest('article.card');var it=byKey(c.dataset.key);if(!it)return;
+ if(b.classList.contains('fv')){var i=favs.indexOf(it.key);if(i>-1){favs.splice(i,1);toast('انشال من المفضلة');}else{favs.push(it.key);toast('انحفظ في المفضلة ⭐');}ls('ag_favs',favs);paintFav();if(gfav.getAttribute('aria-pressed')==='true')gfav.click(),gfav.click();return;}
+ var site=location.origin+location.pathname+'#'+it.sec;
+ if(b.classList.contains('sh')){var text=it.name+' في العين'+(it.map?('\nالموقع: '+it.map):'')+'\nمن دليل العين: '+site;
+  if(navigator.share){navigator.share({title:it.name,text:text}).catch(function(){});}else{window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');}return;}
+ if(b.classList.contains('rp')){var msg='تنبيه لدليل العين: «'+it.name+'» في قسم '+it.st+' ممكن مسكّر أو تغيّر مكانه.';
+  if(REPORT_WA){window.open('https://wa.me/'+REPORT_WA+'?text='+encodeURIComponent(msg),'_blank');return;}
+  var done=function(){toast('نسخنا لك الرسالة، ألصقها في رسالة لنا على تيك توك');setTimeout(function(){window.open(TIKTOK,'_blank')},900);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){prompt('انسخ الرسالة وأرسلها لنا على تيك توك:',msg)});}else{prompt('انسخ الرسالة وأرسلها لنا على تيك توك:',msg);}}
+});
+paintFav();
+})();
 </script>
 </body>
 </html>
