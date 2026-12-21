@@ -159,10 +159,48 @@ footer a{color:#9fd0ff}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#0b1f3a;color:#fff;border:1px solid #2a4f80;border-radius:14px;padding:12px 16px;font-size:14px;max-width:min(92vw,420px);text-align:center;opacity:0;transition:.25s;z-index:99;pointer-events:none}
 .toast.on{opacity:1;transform:translateX(-50%)}
 </style>
+<style id="app-css">
+/* شكل التطبيق: الرئيسية مربعات، وكل قسم صفحة لحاله */
+.topnav{display:none}
+body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+#home{background:light-dark(#f6f8fb,var(--bg))}
+#home .hw{max-width:560px;margin:auto;padding-inline:20px}
+.hhd{display:flex;align-items:center;justify-content:space-between;padding-top:24px}
+.hhd span{font-size:14px;color:var(--mut);font-weight:500}
+.hhd p{margin:0;font-size:30px;font-weight:700;line-height:1.3}
+#home .gs{background:transparent;border:0;padding-block:16px 0}
+#home .gs .w{max-width:560px;padding-inline:20px}
+#home #gq{border-radius:16px}
+#home .gsn:empty,#home .gres:empty{display:none}
+.hero{display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;height:150px;margin-top:18px;padding:20px;box-sizing:border-box;border-radius:24px;background:#0b1f3a;color:#fff;text-decoration:none}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero>*:not(svg){position:relative;line-height:1.5}
+.hero small{font-size:12px;font-weight:700;color:#9fd0ff}.hero b{font-size:22px}.hero span{font-size:13px;color:#c9d8ee}
+.hh{font-size:18px!important;margin:22px 0 12px!important}.hh::after{display:none!important}
+.hg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 10px}
+.ht{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;text-align:center;line-height:1.35}
+.ht span{width:100%;aspect-ratio:1;border-radius:22px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,light-dark(var(--ac),var(--acd)) 13%,var(--bg));color:light-dark(var(--ac),var(--acd));transition:transform .15s}
+.ht svg{width:42%;height:42%}
+.ht:active span{transform:scale(.94)}
+.ht:focus-visible{outline:none}.ht:focus-visible span{outline:2px solid light-dark(var(--ac),var(--acd));outline-offset:3px}
+.htt{display:flex;align-items:center;gap:12px;margin:22px 0 26px;padding:12px 14px;border-radius:20px;background:light-dark(#fff,#13233a);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.htt .i{flex:0 0 44px;height:44px;border-radius:13px;background:#0f1b33;display:flex;align-items:center;justify-content:center}.htt .i svg{width:24px;height:24px}
+.htt .t{flex:1;display:flex;flex-direction:column;line-height:1.4}.htt .t b{font-size:15px}.htt .t small{font-size:13px;color:var(--mut);text-align:right}
+.htt .f{height:36px;padding:0 16px;border-radius:18px;background:light-dark(#0f1b33,#eef3fa);color:light-dark(#fff,#0f1b33);font-size:13px;font-weight:700;display:flex;align-items:center}
+.bnav{position:fixed;top:auto;bottom:0;color:var(--ink);left:0;right:0;z-index:20;display:flex;justify-content:space-around;align-items:flex-start;height:calc(72px + env(safe-area-inset-bottom));padding-top:8px;box-sizing:border-box;background:light-dark(rgba(255,255,255,.97),rgba(11,22,38,.97));border-top:1px solid var(--line)}
+.bnav>*{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px;min-height:48px;background:none;border:0;padding:0;font:inherit;font-size:12px;font-weight:600;color:var(--mut);text-decoration:none;cursor:pointer}
+.bnav svg{width:24px;height:24px}
+.bnav .on{color:var(--clay);font-weight:700}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-bottom:8px;font-size:15px;font-weight:700;color:light-dark(var(--ac,var(--clay)),var(--acd,#7db7ff));text-decoration:none}
+.back svg{width:20px;height:20px}
+body.rt section[id]{display:none;padding-top:16px}
+body.rt section[id].on{display:block}
+body.rt:not(.hm) #home{display:none}
+</style>
 </head>
 <body>
 <input type="checkbox" id="mnu" hidden>
-<nav><div class="w">
+<nav class="topnav"><div class="w">
 <b><svg width="34" height="34" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="24" fill="#13315c" stroke="#4aa3ff" stroke-width="3"/><circle cx="62" cy="30" r="10" fill="#4aa3ff"/><path d="M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36 M48 42 C52 34 50 26 44 20" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 80 H82" stroke="#4aa3ff" stroke-width="4" stroke-linecap="round"/></svg>دليل العين</b>
 <span class="navr"><button type="button" class="ibtn" id="ibtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>ثبّت التطبيق</button><label for="mnu" class="mbtn" aria-label="فتح القائمة"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label></span>
 </div></nav>
@@ -180,15 +218,9 @@ footer a{color:#9fd0ff}
 <small>دليل غير رسمي لمدينة العين</small>
 </aside>
 
-<!-- الشريط العلوي: حساب التيك توك في النص -->
-<div class="topbar"><div class="w">
-<a class="tb tt" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener">
-<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#4aa3ff"/><path d="M27 12v17.5a5.5 5.5 0 1 1-5.5-5.5" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M27 12c1 4 4 6.5 8 6.8" stroke="#06142a" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
-<span class="tbx"><b>تابعنا على تيك توك</b><small dir="ltr">@alainguide1</small></span>
-<span class="tbb">تابع</span>
-</a>
-</div></div>
-
+<!-- الصفحة الرئيسية بشكل تطبيق: كل الأقسام في مربعات -->
+<div id="home">
+<div class="hw hhd"><div><span>هلا فيك في</span><p>دليل العين</p></div><svg width="48" height="48" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="26" fill="#0b1f3a"/><circle cx="62" cy="30" r="10" fill="#4aa3ff"/><path d="M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36 M48 42 C52 34 50 26 44 20" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
 <!-- البحث في الدليل كامل + المفضلة -->
 <div class="gs" id="gs"><div class="w">
 <label for="gq" class="sr">ابحث في الدليل</label>
@@ -199,6 +231,13 @@ footer a{color:#9fd0ff}
 <p class="gsn" id="gsn" aria-live="polite"></p>
 <div class="gres" id="gres"></div>
 </div></div>
+<div class="hw">
+<a class="hero" href="#places"><svg viewBox="0 0 390 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="70" cy="44" r="22" fill="#4aa3ff" opacity=".9"/><path d="M0 150 L120 60 L190 110 L260 40 L390 130 L390 150 Z" fill="#13315c"/><path d="M150 150 L260 70 L390 150 Z" fill="#1b4378"/></svg><small>لا تفوتك</small><b>طلعة جبل حفيت</b><span>شوف أبرز معالم العين ←</span></a>
+<h2 class="hh">الأقسام</h2>
+<div class="hg"><a class="ht" href="#places" style="--ac:#2f6f3e;--acd:#7fd19a"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l2-1V5h2v2h2V5h2v2h2V5h2v4l2 1v11"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg></span>المعالم</a><a class="ht" href="#food" style="--ac:#b0413e;--acd:#ff9a8f"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3"/><path d="M8 3v18"/><path d="M18 21V3c-2.2 1.4-3 4-3 7v3h3"/></svg></span>المطاعم</a><a class="ht" href="#hubs" style="--ac:#8a4b1f;--acd:#f0b080"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2-5H5z"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></span>ساحات الأكل</a><a class="ht" href="#coffee" style="--ac:#7a2e5c;--acd:#f0a0cc"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M3 21h14"/></svg></span>القهوة</a><a class="ht" href="#malls" style="--ac:#6b3fa0;--acd:#c7a4ff"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 11V6a3 3 0 0 1 6 0v5"/></svg></span>المولات</a><a class="ht" href="#deals" style="--ac:#a8761a;--acd:#f2c66b"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/><path d="M10 16l5-5"/></svg></span>التخفيضات</a><a class="ht" href="#hotels" style="--ac:#245b8f;--acd:#9fd0ff"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v15"/><path d="M3 16h18v4"/><path d="M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12.5" r="2"/></svg></span>الفنادق</a></div>
+<a class="htt" href="https://www.tiktok.com/@alainguide1" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg></span><span class="t"><b>تابعنا على تيك توك</b><small dir="ltr">@alainguide1</small></span><span class="f">تابع</span></a>
+</div>
+</div>
 <h1 class="sr">دليل العين: دليلك الكامل لمدينة العين</h1>
 
 
@@ -598,6 +637,7 @@ footer a{color:#9fd0ff}
 </div></section>
 
 <footer><div class="w">دليل غير رسمي لمدينة العين · آخر تحديث: ديسمبر 2026 · المصادر: زوروا أبوظبي، دائرة الثقافة والسياحة – أبوظبي، المكتب الإعلامي لحكومة أبوظبي، بلدية العين، ناشونال جيوغرافيك</div></footer>
+<nav class="bnav" aria-label="التنقل"><a href="#" id="bn-home"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a><button type="button" id="bn-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>بحث</button><button type="button" id="bn-fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>المفضلة</button><label for="mnu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>المزيد</label></nav>
 <div class="idlg" id="idlg" role="dialog" aria-modal="true" aria-labelledby="idt"><div class="box">
 <h3 id="idt">ثبّت دليل العين على الآيفون</h3>
 <ol><li>اضغط زر المشاركة <b>⬆︎</b> في سفاري.</li><li>اختر <b>«إضافة إلى الشاشة الرئيسية»</b>.</li><li>اضغط <b>«إضافة»</b>، وبتطلع أيقونة النخلة على شاشتك.</li></ol>
@@ -680,7 +720,7 @@ if(cd)cd.querySelectorAll('.ag').forEach(function(g){var ar=g.querySelector('h4'
   items.push({key:'coffee|'+name+'|'+area,name:name,sub:(s?s.textContent.trim()+' · ':'')+area,sec:'coffee',st:'القهوة المختصة',map:a.href,el:a,coffee:1,txt:norm(a.textContent+' '+area+' قهوه كافيه')});});});
 function byKey(k){for(var i=0;i<items.length;i++)if(items[i].key===k)return items[i];}
 function paintFav(){document.querySelectorAll('article.card[data-key]').forEach(function(c){var on=favs.indexOf(c.dataset.key)>-1,b=c.querySelector('.cact .fv');if(!b)return;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'محفوظ':'حفظ';});document.getElementById('gfn').textContent=favs.length;}
-function goTo(it){var el=it.el;if(it.coffee){if(cd)cd.open=true;el.hidden=false;var g=el.closest('.ag');if(g)g.hidden=false;}
+function goTo(it){if(window.agShow)agShow(it.sec);var el=it.el;if(it.coffee){if(cd)cd.open=true;el.hidden=false;var g=el.closest('.ag');if(g)g.hidden=false;}
  var d=el.closest('details');if(d)d.open=true;
  var tp=el.closest('.tp');if(tp){var ts=tp.parentNode,tps=[].slice.call(ts.querySelectorAll(':scope>.tp')),ins=ts.querySelectorAll(':scope>input');var n=tps.indexOf(tp);if(ins[n])ins[n].checked=true;}
  setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');},60);}
@@ -709,6 +749,29 @@ document.addEventListener('click',function(e){var b=e.target.closest('.cact butt
 });
 paintFav();
 window.agGo=function(sec,name){for(var i=0;i<items.length;i++){if(items[i].sec===sec&&items[i].name===name){goTo(items[i]);return;}}};
+})();
+</script>
+<script>
+/* التنقل بين الرئيسية والأقسام: الرابط #places يفتح قسم المعالم لحاله، وبدون # تطلع الرئيسية */
+(function(){var B=document.body,skip=false,secs=[].slice.call(document.querySelectorAll('main section[id], body>section[id]'));
+if(!secs.length)secs=[].slice.call(document.querySelectorAll('section[id]'));
+var ids=secs.map(function(x){return x.id});
+secs.forEach(function(sec){var w=sec.querySelector('.w');if(!w)return;var a=document.createElement('a');a.className='back';a.href='#';
+ a.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>كل الأقسام';w.insertBefore(a,w.firstChild);});
+function route(){var h=location.hash.slice(1),cur=null;
+ if(h){var e=document.getElementById(h);if(e){var s=e.closest('section[id]');if(s&&ids.indexOf(s.id)>-1)cur=s.id;}}
+ secs.forEach(function(s){s.classList.toggle('on',s.id===cur)});
+ B.classList.add('rt');B.classList.toggle('hm',!cur);
+ document.getElementById('bn-home').classList.toggle('on',!cur);
+ if(cur){var d=document.querySelector('#'+cur+' details.sec');if(d)d.open=true;}
+ if(!skip)window.scrollTo(0,0);skip=false;}
+window.agShow=function(id){if(location.hash!=='#'+id){skip=true;location.hash=id;}else route();};
+addEventListener('hashchange',route);route();
+function home(){if(location.hash){history.pushState(null,'',location.pathname+location.search);route();}}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"]');if(a){e.preventDefault();home();}});
+addEventListener('popstate',route);
+document.getElementById('bn-search').addEventListener('click',function(){home();var q=document.getElementById('gq');setTimeout(function(){q.focus();q.scrollIntoView({block:'center'})},30);});
+document.getElementById('bn-fav').addEventListener('click',function(){home();var f=document.getElementById('gfav');if(f.getAttribute('aria-pressed')!=='true')f.click();setTimeout(function(){f.scrollIntoView({block:'start'})},30);});
 })();
 </script>
 </body>
