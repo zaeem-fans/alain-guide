@@ -202,6 +202,27 @@ body.rt:not(.hm) #home{display:none}
 .evc .t{flex:1;display:flex;flex-direction:column;gap:4px;line-height:1.6}.evc b{font-size:18px}.evc small{font-size:14px;color:var(--mut)}
 .evc .ex{flex:0 0 22px;height:22px;color:light-dark(var(--ac),var(--acd))}
 </style>
+<style id="lang-css">
+.hhr{display:flex;align-items:center;gap:10px}
+.langb{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border-radius:22px;border:1px solid var(--line);background:light-dark(#fff,#13233a);color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.langb svg{width:20px;height:20px}
+.sml{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:0 14px;border:0;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-align:start}.sml svg{width:20px;height:20px}
+.lsh{position:fixed;inset:0;z-index:60}.lsh[hidden]{display:none}
+.lsb{position:absolute;inset:0;background:rgba(5,12,24,.55)}
+.lsp{position:absolute;left:0;right:0;bottom:0;max-height:82vh;overflow:auto;max-width:560px;margin:auto;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-sizing:border-box;border-radius:24px 24px 0 0;background:var(--bg);color:var(--ink)}
+.lsh-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.lsh-h b{font-size:17px}
+.lsx{width:44px;height:44px;border:0;border-radius:22px;background:light-dark(#eef1f6,#1a2a44);color:var(--ink);font-size:18px;cursor:pointer}
+.lsg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lsg button{min-height:48px;padding:6px;border-radius:14px;border:1px solid var(--line);background:light-dark(#fff,#13233a);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.lsg button.on{border:2px solid var(--clay);color:var(--clay);font-weight:800}
+.lsm{margin:16px 0 8px;font-size:13px;font-weight:700;color:var(--mut)}
+#gte select{width:100%;min-height:48px;border-radius:14px;border:1px solid var(--line);padding:0 12px;font:inherit;background:light-dark(#fff,#13233a);color:var(--ink)}
+#gte .goog-te-gadget{font-size:0!important;color:transparent!important}#gte .goog-te-gadget>span{display:none!important}
+.lsn{margin:12px 0 0;font-size:12px;color:var(--mut)}
+body>.skiptranslate,iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}
+body{top:0!important}
+font[style]{background:none!important;box-shadow:none!important}
+</style>
 </head>
 <body>
 <input type="checkbox" id="mnu" hidden>
@@ -220,13 +241,14 @@ body.rt:not(.hm) #home{display:none}
 <a href="#deals" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/><path d="M10 16l5-5"/></svg>محلات التخفيضات</a>
 <a href="#hotels" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5v15"/><path d="M3 16h18v4"/><path d="M21 16v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12.5" r="2"/></svg>الفنادق</a>
 <a href="#events" onclick="document.getElementById('mnu').checked=false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v2M14 11v2M14 16v2"/></svg>الفعاليات</a>
+<button type="button" class="sml notranslate" data-lang-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>اللغة · Language</button>
 <button type="button" class="sib" id="sib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>ثبّت التطبيق على جوالك</button>
 <small>دليل غير رسمي لمدينة العين</small>
 </aside>
 
 <!-- الصفحة الرئيسية بشكل تطبيق: كل الأقسام في مربعات -->
 <div id="home">
-<div class="hw hhd"><div><span>هلا فيك في</span><p>دليل العين</p></div><svg width="48" height="48" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="26" fill="#0b1f3a"/><circle cx="62" cy="30" r="10" fill="#4aa3ff"/><path d="M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36 M48 42 C52 34 50 26 44 20" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+<div class="hw hhd"><div><span>هلا فيك في</span><p>دليل العين</p></div><div class="hhr"><button type="button" class="langb notranslate" data-lang-open aria-label="اللغة · Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span id="langc">AR</span></button><svg width="48" height="48" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="26" fill="#0b1f3a"/><circle cx="62" cy="30" r="10" fill="#4aa3ff"/><path d="M48 78 C47 64 46 54 48 42 M48 42 C40 34 30 34 22 40 M48 42 C42 30 34 26 26 26 M48 42 C54 32 62 30 72 36 M48 42 C52 34 50 26 44 20" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div></div>
 <!-- البحث في الدليل كامل + المفضلة -->
 <div class="gs" id="gs"><div class="w">
 <label for="gq" class="sr">ابحث في الدليل</label>
@@ -657,6 +679,7 @@ body.rt:not(.hm) #home{display:none}
 </div></section>
 
 <footer><div class="w">دليل غير رسمي لمدينة العين · آخر تحديث: ديسمبر 2026 · المصادر: زوروا أبوظبي، دائرة الثقافة والسياحة – أبوظبي، المكتب الإعلامي لحكومة أبوظبي، بلدية العين، ناشونال جيوغرافيك</div></footer>
+<div class="lsh notranslate" id="lsh" hidden><div class="lsb" data-lang-close></div><div class="lsp" role="dialog" aria-modal="true" aria-labelledby="lsht"><div class="lsh-h"><b id="lsht">اختر اللغة · Choose language</b><button type="button" class="lsx" data-lang-close aria-label="إغلاق">✕</button></div><div class="lsg"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button><button type="button" data-l="ur">اردو</button><button type="button" data-l="hi">हिन्दी</button><button type="button" data-l="ml">മലയാളം</button><button type="button" data-l="bn">বাংলা</button><button type="button" data-l="ta">தமிழ்</button><button type="button" data-l="tl">Filipino</button><button type="button" data-l="ne">नेपाली</button><button type="button" data-l="si">සිංහල</button><button type="button" data-l="ps">پښتو</button><button type="button" data-l="fa">فارسی</button><button type="button" data-l="ru">Русский</button><button type="button" data-l="zh-CN">中文</button><button type="button" data-l="fr">Français</button><button type="button" data-l="de">Deutsch</button><button type="button" data-l="es">Español</button><button type="button" data-l="it">Italiano</button><button type="button" data-l="tr">Türkçe</button><button type="button" data-l="id">Indonesia</button><button type="button" data-l="pt">Português</button><button type="button" data-l="ja">日本語</button><button type="button" data-l="ko">한국어</button><button type="button" data-l="so">Soomaali</button></div><p class="lsm">لغات ثانية · More languages</p><div id="gte"></div><p class="lsn">الترجمة آلية من Google، وممكن تطلع فيها أخطاء.</p></div></div>
 <nav class="bnav" aria-label="التنقل"><a href="#" id="bn-home"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a><button type="button" id="bn-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>بحث</button><button type="button" id="bn-fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>المفضلة</button><label for="mnu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>المزيد</label></nav>
 <div class="idlg" id="idlg" role="dialog" aria-modal="true" aria-labelledby="idt"><div class="box">
 <h3 id="idt">ثبّت دليل العين على الآيفون</h3>
@@ -792,6 +815,25 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href="#"
 addEventListener('popstate',route);
 document.getElementById('bn-search').addEventListener('click',function(){home();var q=document.getElementById('gq');setTimeout(function(){q.focus();q.scrollIntoView({block:'center'})},30);});
 document.getElementById('bn-fav').addEventListener('click',function(){home();var f=document.getElementById('gfav');if(f.getAttribute('aria-pressed')!=='true')f.click();setTimeout(function(){f.scrollIntoView({block:'start'})},30);});
+})();
+</script>
+<script>
+/* اللغات: ترجمة آلية من Google، تتحمل بس لو الزائر اختار لغة غير العربية */
+(function(){var RTL=['ar','ur','fa','ps','he','iw','ckb','sd','ug','yi','dv'];
+function cur(){var m=document.cookie.match(/(?:^|;\s*)googtrans=\/[^/]*\/([^;]+)/);return m?decodeURIComponent(m[1]):'ar';}
+function setC(v){var h=location.hostname,exp=v?'':';expires=Thu, 01 Jan 1970 00:00:00 GMT';var val=v?'/ar/'+v:'';
+ document.cookie='googtrans='+val+';path=/'+exp;if(h.indexOf('.')>-1)document.cookie='googtrans='+val+';path=/;domain=.'+h+exp;}
+var loaded=false;function load(){if(loaded)return;loaded=true;window.agGT=function(){try{new google.translate.TranslateElement({pageLanguage:'ar',autoDisplay:false},'gte');}catch(e){}};
+ var sc=document.createElement('script');sc.src='https://translate.google.com/translate_a/element.js?cb=agGT';sc.async=true;document.head.appendChild(sc);}
+var L=cur();if(L!=='ar'){document.documentElement.lang=L;if(RTL.indexOf(L.split('-')[0])<0)document.documentElement.dir='ltr';load();}
+document.getElementById('langc').textContent=L.split('-')[0].toUpperCase();
+var sh=document.getElementById('lsh');
+[].forEach.call(document.querySelectorAll('#lsh [data-l]'),function(b){if(b.getAttribute('data-l')===L)b.classList.add('on');
+ b.addEventListener('click',function(){var v=b.getAttribute('data-l');if(v===L){sh.hidden=true;return;}setC(v==='ar'?'':v);location.reload();});});
+document.addEventListener('click',function(e){if(e.target.closest('[data-lang-open]')){var m=document.getElementById('mnu');if(m)m.checked=false;sh.hidden=false;load();var f=sh.querySelector('.on')||sh.querySelector('[data-l]');f.focus();}
+ else if(e.target.closest('[data-lang-close]'))sh.hidden=true;});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sh.hidden)sh.hidden=true;});
+document.getElementById('gte').addEventListener('change',function(e){var v=e.target.value;if(v){setC(v==='ar'?'':v);setTimeout(function(){location.reload()},50);}});
 })();
 </script>
 </body>
