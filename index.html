@@ -851,10 +851,10 @@ document.getElementById('gte').addEventListener('change',function(e){var v=e.tar
 })();
 </script>
 <script>
-/* عداد الزوار: يزيد مرة في اليوم لكل زائر، ويبين بس لو السيرفر جاوب */
+/* عداد الزوار: يزيد مرة في اليوم لكل زائر، ويبين للزوار بس لما يوصل 100 زيارة */
 (function(){var el=document.getElementById('vcnt');if(!el||!window.fetch)return;
 fetch('/api/visits',{method:'POST'}).then(function(r){return r.ok?r.json():null}).then(function(d){
- if(d&&d.total>0){document.getElementById('vnum').textContent=d.total.toLocaleString('en-US');el.hidden=false;}}).catch(function(){});})();
+ if(d&&d.total>=100){document.getElementById('vnum').textContent=d.total.toLocaleString('en-US');el.hidden=false;}}).catch(function(){});})();
 </script>
 </body>
 </html>
