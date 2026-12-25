@@ -1,6 +1,8 @@
 // دليل العين: عداد الزوار (Cloudflare Pages Functions)
 // يحتاج ربط مساحة KV باسم VISITS من إعدادات المشروع في Cloudflare.
 // كل جهاز/شبكة ينحسب مرة وحدة في اليوم، عشان التحديث المتكرر ما يزيد العدد.
+// BASE: الزيارات اللي سجلها Cloudflare Web Analytics قبل ما يشتغل العداد (170 زيارة لين 26 ديسمبر 2026، ناقص 25 حسبها العداد نفسه).
+const BASE = 145;
 
 const J = (o, s = 200) => new Response(JSON.stringify(o), {
   status: s,
@@ -27,5 +29,5 @@ export async function onRequest({ request, env }) {
       await kv.put('total', String(total));
     }
   }
-  return J({ total });
+  return J({ total: total + BASE });
 }
