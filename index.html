@@ -851,9 +851,9 @@ document.getElementById('gte').addEventListener('change',function(e){var v=e.tar
 })();
 </script>
 <script>
-/* عداد الزوار: يزيد مرة في اليوم لكل زائر، ويبين للزوار بس لما يوصل 100 زيارة */
+/* عداد الزيارات (مثل Cloudflare): كل دخول من برا زيارة، والتحديث والتنقل داخل الدليل ما ينحسب. يبين بس لما يوصل 100 */
 (function(){var el=document.getElementById('vcnt');if(!el||!window.fetch)return;
-fetch('/api/visits',{method:'POST'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+(function(){var ss=null;try{ss=sessionStorage}catch(e){}var r=document.referrer,inside=false;try{inside=!!r&&new URL(r).origin===location.origin}catch(e){}var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];var reload=nav&&nav.type==='reload';var counted=ss&&ss.getItem('agv');var hit=!inside&&!reload&&!counted;if(hit&&ss)try{ss.setItem('agv','1')}catch(e){}return fetch('/api/visits',{method:hit?'POST':'GET'});})().then(function(r){return r.ok?r.json():null}).then(function(d){
  if(d&&d.total>=100){document.getElementById('vnum').textContent=d.total.toLocaleString('en-US');el.hidden=false;}}).catch(function(){});})();
 </script>
 </body>

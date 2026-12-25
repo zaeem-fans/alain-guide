@@ -1,7 +1,8 @@
-// دليل العين: عداد الزوار (Cloudflare Pages Functions)
+// دليل العين: عداد الزيارات (Cloudflare Pages Functions)
 // يحتاج ربط مساحة KV باسم VISITS من إعدادات المشروع في Cloudflare.
-// كل جهاز/شبكة ينحسب مرة وحدة في اليوم، عشان التحديث المتكرر ما يزيد العدد.
-// BASE: الزيارات اللي سجلها Cloudflare Web Analytics قبل ما يشتغل العداد (170 زيارة لين 26 ديسمبر 2026، ناقص 25 حسبها العداد نفسه).
+// يحسب الزيارات بنفس طريقة Cloudflare Web Analytics: كل مرة أحد يدخل الدليل من برا
+// تنحسب زيارة، حتى لو نفس الشخص رجع بعدين. التنقل داخل الدليل ما ينحسب (الصفحة تتحقق من هذا).
+// BASE: الزيارات اللي سجلها Cloudflare قبل ما يشتغل العداد (170 لين 26 ديسمبر 2026، ناقص 25 حسبها العداد).
 const BASE = 145;
 
 const J = (o, s = 200) => new Response(JSON.stringify(o), {
@@ -14,17 +15,19 @@ async function hash(t) {
   return [...new Uint8Array(b)].slice(0, 12).map(x => x.toString(16).padStart(2, '0')).join('');
 }
 
+const BOT = /bot|crawl|spider|slurp|preview|fetch|headless|lighthouse|python|curl|wget/i;
+
 export async function onRequest({ request, env }) {
   const kv = env.VISITS;
   if (!kv) return J({ error: 'no-kv' }, 503);
   let total = +(await kv.get('total') || 0);
-  if (request.method === 'POST') {
-    // يوم دبي (UTC+4)، وعنوان الشبكة ينحفظ مشفّر ويختفي بعد يومين
-    const day = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 10);
+  if (request.method === 'POST' && !BOT.test(request.headers.get('user-agent') || '')) {
+    // حماية من التلاعب: نفس الشبكة تزيد العداد 3 مرات بالكثير في الدقيقة
     const ip = request.headers.get('CF-Connecting-IP') || 'x';
-    const key = 'seen:' + day + ':' + await hash(ip + '|' + day);
-    if (!(await kv.get(key))) {
-      await kv.put(key, '1', { expirationTtl: 172800 });
+    const key = 'rl:' + await hash(ip) + ':' + Math.floor(Date.now() / 60000);
+    const n = +(await kv.get(key) || 0);
+    if (n < 3) {
+      await kv.put(key, String(n + 1), { expirationTtl: 120 });
       total += 1;
       await kv.put('total', String(total));
     }

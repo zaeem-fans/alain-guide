@@ -1,6 +1,6 @@
 // تطبيق دليل العين: يحفظ نسخة من الموقع عشان يفتح حتى بدون نت.
 // الصفحة دايماً تنجاب من النت أول (عشان التعديلات توصل على طول)، والنسخة المحفوظة احتياط.
-const CACHE = 'alain-guide-v1';
+const CACHE = 'alain-guide-v2';
 const CORE = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -19,6 +19,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // الخطوط والخرائط والروابط الخارجية تمشي عادي
+  if (url.pathname.startsWith('/api/')) return; // العداد وغيره لازم يجي من السيرفر دايماً، ما ينحفظ
 
   if (req.mode === 'navigate') {
     e.respondWith(
